@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Welche Rechtsform passt zu Leo?</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:wght@400;600&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+/* ===========================================
+   THEME – drei Rechtsformen, drei Farben
+   Einzelunternehmung = Orange, KG = Petrol, GmbH = Kobaltblau
+   =========================================== */
+:root{
+  --cream:#FFF3DF; --ink:#1A1A2E; --muted:#5b5870;
+  --eu:#FF6B35; --kg:#00A19A; --gmbh:#2F4BFF; --gold:#FFC43D; --red:#E63946; --green:#2BB673;
+  --font-display:'Bricolage Grotesque',sans-serif; --font-body:'Instrument Sans',sans-serif; --font-hand:'Caveat',cursive;
+  --ease:cubic-bezier(0.16,1,0.3,1);
+  --stage-bg:#14141f; --slide-bg:var(--cream);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+
+/* === VIEWPORT BASE (frontend-slides, vollständig) === */
+html,body{width:100%;height:100%;margin:0;overflow:hidden;background:var(--stage-bg,#000)}
+.deck-viewport{position:fixed;inset:0;overflow:hidden;background:var(--stage-bg,#000)}
+.deck-stage{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden;transform-origin:0 0;background:var(--slide-bg,#fff)}
+.slide{position:absolute;inset:0;width:1920px;height:1080px;overflow:hidden;display:block;visibility:hidden;opacity:0;pointer-events:none;background:var(--slide-bg,#fff)}
+.slide.active,.slide.visible{visibility:visible;opacity:1;pointer-events:auto;z-index:1}
+img,video,canvas,svg{max-width:100%;max-height:100%}
+.deck-controls{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:1000}
+@media print{html,body{width:1920px;height:auto;overflow:visible;background:#fff}.deck-viewport{position:static;overflow:visible;background:#fff}.deck-stage{position:static;width:auto;height:auto;transform:none!important;background:none}.slide{position:relative;display:block!important;visibility:visible!important;opacity:1!important;pointer-events:auto!important;width:1920px;height:1080px;break-after:page;page-break-after:always}.slide:last-child{break-after:auto;page-break-after:auto}.deck-controls{display:none!important}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.2s!important}}
+
+/* === GRUNDLAYOUT === */
+.slide{font-family:var(--font-body);color:var(--ink);padding:110px 130px}
+.slide.active,.slide.visible{display:flex;flex-direction:column;justify-content:center}
+.slide.active>.speaker,.slide.active>.pagenr,.slide.active>.blob{position:absolute}
+.slide::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(26,26,46,.08) 2px,transparent 2px);background-size:36px 36px;pointer-events:none}
+h1,h2,h3{font-family:var(--font-display);font-weight:800;letter-spacing:-.02em;line-height:.95}
+h2{font-size:104px;margin-bottom:48px}
+h3{font-size:52px;margin-bottom:14px}
+p,li{font-size:40px;line-height:1.4}
+.kicker{align-self:flex-start;font-family:var(--font-display);font-weight:600;font-size:26px;text-transform:uppercase;letter-spacing:.18em;margin-bottom:22px;display:inline-block;padding:8px 20px;border-radius:40px;color:#fff;background:var(--ink)}
+.hand{font-family:var(--font-hand);font-size:46px;color:var(--muted)}
+mark{background:linear-gradient(transparent 55%,var(--gold) 55%);color:inherit;padding:0 4px}
+.para{white-space:nowrap;font-family:var(--font-display);font-size:22px;font-weight:600;padding:4px 12px;border:2px solid currentColor;border-radius:8px;margin-left:8px;vertical-align:middle;opacity:.8}
+
+/* Farbwelten pro Rechtsform */
+.eu{--c:var(--eu)} .kg{--c:var(--kg)} .gmbh{--c:var(--gmbh)} .mix{--c:var(--gold)}
+.slide.eu .kicker,.slide.kg .kicker,.slide.gmbh .kicker{align-self:flex-start;background:var(--c)}
+.slide .blob{position:absolute;border-radius:50%;background:var(--c,var(--gold));opacity:.95;z-index:0}
+.slide>*{position:relative;z-index:1}
+
+/* Sprecher-Chip (oben rechts) */
+.speaker{position:absolute;top:56px;right:70px;font-family:var(--font-display);font-weight:600;font-size:24px;padding:10px 22px;border-radius:40px;background:#fff;border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink)}
+.pagenr{position:absolute;bottom:50px;right:70px;font-family:var(--font-display);font-size:24px;color:var(--muted)}
+
+/* Karten */
+.cards{display:grid;gap:36px}
+.card{background:#fff;border:4px solid var(--ink);border-radius:28px;padding:52px 50px;box-shadow:10px 10px 0 var(--c,var(--ink))}
+.card .icon{font-size:90px;line-height:1;margin-bottom:18px}
+.card p{font-size:34px}
+.big-emoji{font-size:200px;line-height:1}
+
+/* === ANIMATION: gestaffeltes Einblenden === */
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.slide.visible .reveal{opacity:1;transform:none}
+.slide.visible .reveal:nth-child(2){transition-delay:.12s}
+.slide.visible .reveal:nth-child(3){transition-delay:.24s}
+.slide.visible .reveal:nth-child(4){transition-delay:.36s}
+.slide.visible .reveal:nth-child(5){transition-delay:.48s}
+.slide.visible .reveal:nth-child(6){transition-delay:.6s}
+.pop{transform:scale(.6) rotate(-8deg);opacity:0;transition:all .8s var(--ease) .3s}
+.slide.visible .pop{transform:none;opacity:1}
+@keyframes float{50%{transform:translateY(-18px)}}
+.float{animation:float 5s ease-in-out infinite}
+
+/* === TITELFOLIE === */
+.title-slide{background:var(--ink);color:var(--cream);display:flex;flex-direction:column;justify-content:center}
+.title-slide::before{background-image:radial-gradient(rgba(255,243,223,.08) 2px,transparent 2px)}
+.title-slide h1{font-size:170px;max-width:1200px}
+.title-slide h1 span{color:var(--gold)}
+.trio{position:absolute;right:120px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:28px}
+.pill{font-family:var(--font-display);font-weight:800;font-size:54px;padding:22px 54px;border-radius:80px;color:#fff;transform:rotate(-4deg);box-shadow:8px 8px 0 rgba(0,0,0,.35)}
+.pill:nth-child(2){transform:rotate(3deg);margin-left:80px}
+.pill:nth-child(3){transform:rotate(-2deg);margin-left:20px}
+
+/* Ablauf */
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;margin-top:40px}
+.step{border-radius:30px;padding:44px 36px;color:#fff;min-height:400px;display:flex;flex-direction:column;justify-content:space-between}
+.step b{font-family:var(--font-display);font-size:120px;line-height:1;opacity:.5}
+.step h3{font-size:46px}
+
+/* Zwei Spalten */
+.split{display:grid;grid-template-columns:1.15fr .85fr;gap:80px;align-items:center;height:100%}
+ul.clean{list-style:none}
+ul.clean li{padding-left:56px;position:relative;margin-bottom:26px}
+ul.clean li::before{content:"";position:absolute;left:0;top:14px;width:28px;height:28px;border-radius:8px;background:var(--c,var(--ink));transform:rotate(12deg)}
+
+/* Haftungs-Waage */
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:50px}
+.vs .card{text-align:center}
+
+/* Rechenbeispiel */
+.calc{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:10px}
+.calc .card{text-align:center}
+.calc .num{font-family:var(--font-display);font-weight:800;font-size:92px;color:var(--c)}
+.bar{display:flex;height:90px;border-radius:20px;overflow:hidden;border:4px solid var(--ink);margin-top:44px;font-family:var(--font-display);font-weight:800;font-size:34px;color:#fff}
+.bar div{display:flex;align-items:center;justify-content:center}
+
+/* Vergleichstabelle */
+table.cmp{width:100%;border-collapse:separate;border-spacing:0 16px;font-size:38px}
+table.cmp th{font-family:var(--font-display);font-size:40px;color:#fff;padding:18px;border-radius:18px}
+table.cmp td{background:#fff;padding:20px 26px;border-top:3px solid var(--ink);border-bottom:3px solid var(--ink);text-align:center}
+table.cmp td:first-child{text-align:left;font-weight:600;border-left:3px solid var(--ink);border-radius:16px 0 0 16px}
+table.cmp td:last-child{border-right:3px solid var(--ink);border-radius:0 16px 16px 0}
+.g{color:var(--green);font-weight:700}.r{color:var(--red);font-weight:700}.y{color:#c98a00;font-weight:700}
+
+/* Empfehlung */
+.verdict{background:var(--gmbh);color:#fff;border-radius:40px;padding:60px 70px;box-shadow:14px 14px 0 var(--ink)}
+.verdict h3{font-size:80px}
+
+/* Quiz */
+.quiz{background:var(--gold);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.quiz h2{font-size:120px;max-width:1500px}
+.answer{margin-top:50px;font-family:var(--font-display);font-size:54px;font-weight:800;background:var(--ink);color:var(--gold);padding:24px 60px;border-radius:60px;opacity:0;transition:opacity .5s}
+.answer.show{opacity:1}
+
+/* Leo (SVG-Figur) */
+.leo{width:460px}
+
+/* Steuerung außerhalb der Folie */
+.deck-controls{font-family:var(--font-body);color:#aaa;font-size:14px}
+.progress{position:fixed;left:0;bottom:0;height:6px;background:var(--gold);z-index:1001;transition:width .4s}
+</style>
+</head>
+<body>
+<div class="deck-viewport">
+<main class="deck-stage" id="deckStage">
+
+<!-- ========== 1 TITEL ========== -->
+<section class="slide title-slide active">
+  <div class="speaker" style="background:var(--gold)">🎤 Person 1</div>
+  <p class="hand reveal" style="color:var(--gold)">Eine Entscheidung mit Folgen …</p>
+  <h1 class="reveal">Welche Rechts&shy;form passt zu <span>Leo?</span></h1>
+  <p class="reveal" style="margin-top:40px;opacity:.7">Einzelunternehmung · KG · GmbH</p>
+  <div class="trio">
+    <div class="pill pop" style="background:var(--eu)">e.K.</div>
+    <div class="pill pop" style="background:var(--kg)">KG</div>
+    <div class="pill pop" style="background:var(--gmbh)">GmbH</div>
+  </div>
+</section>
+
+<!-- ========== 2 ABLAUF ========== -->
+<section class="slide">
+  <div class="speaker">🎤 Person 2</div>
+  <span class="kicker reveal">Ablauf</span>
+  <h2 class="reveal">Unser Fahrplan</h2>
+  <div class="timeline">
+    <div class="step reveal" style="background:var(--eu)"><b>01</b><h3>Einzel&shy;unter&shy;nehmung</h3></div>
+    <div class="step reveal" style="background:var(--kg)"><b>02</b><h3>Kommandit&shy;gesellschaft</h3></div>
+    <div class="step reveal" style="background:var(--gmbh)"><b>03</b><h3>GmbH</h3></div>
+    <div class="step reveal" style="background:var(--ink)"><b>04</b><h3>Vergleich &amp; Empfehlung</h3></div>
+  </div>
+  <div class="pagenr">02</div>
+</section>
+
+<!-- ========== 3 WARUM ========== -->
+<section class="slide mix">
+  <div class="speaker">🎤 Person 3</div>
+  <span class="kicker reveal">Warum wichtig?</span>
+  <h2 class="reveal">Drei Fragen, die alles entscheiden</h2>
+  <div class="cards" style="grid-template-columns:repeat(3,1fr)">
+    <div class="card reveal" style="--c:var(--red)"><div class="icon">🛡️</div><h3>Wer haftet?</h3><p>Was passiert bei Schulden – ist auch das Privatvermögen weg?</p></div>
+    <div class="card reveal" style="--c:var(--gold)"><div class="icon">💰</div><h3>Woher kommt das Geld?</h3><p>Eigenes Kapital oder Geld von Partnern und Investoren?</p></div>
+    <div class="card reveal" style="--c:var(--kg)"><div class="icon">🧭</div><h3>Wer entscheidet?</h3><p>Wer führt die Geschäfte und vertritt nach außen?</p></div>
+  </div>
+  <div class="pagenr">03</div>
+</section>
+
+<!-- ========== 4 EINZELUNTERNEHMUNG ========== -->
+<section class="slide eu">
+  <div class="blob" style="width:900px;height:900px;right:-260px;bottom:-320px"></div>
+  <div class="speaker">🎤 Person 4</div>
+  <div class="split">
+    <div>
+      <span class="kicker reveal">01 · Einzelunternehmung</span>
+      <h2 class="reveal">Einer für alles</h2>
+      <ul class="clean">
+        <li class="reveal"><b>Nur 1 Person</b> – der Inhaber / die Inhaberin</li>
+        <li class="reveal"><b>Kein Mindestkapital</b></li>
+        <li class="reveal">Firmenzusatz <b>„e.K.“</b> <span class="para">§ 19 HGB</span></li>
+        <li class="reveal">Inhaber <b>führt</b> (innen) und <b>vertritt</b> (außen) allein</li>
+      </ul>
+    </div>
+    <div style="text-align:center"><div class="big-emoji float pop">🧑‍🔧</div><p class="hand" style="color:var(--ink)">Handwerk, Einzelhandel,<br>Landwirtschaft</p></div>
+  </div>
+  <div class="pagenr">04</div>
+</section>
+
+<!-- ========== 5 EU HAFTUNG ========== -->
+<section class="slide eu">
+  <div class="speaker">🎤 Person 1</div>
+  <span class="kicker reveal">01 · Haftung &amp; Gewinn</span>
+  <h2 class="reveal">Der Haken an der Sache</h2>
+  <div class="vs">
+    <div class="card reveal" style="--c:var(--red)"><div class="icon">🏠🚗💸</div><h3>Unbeschränkte Haftung</h3><p>mit <mark>Geschäfts- <b>und</b> Privatvermögen</mark></p></div>
+    <div class="card reveal" style="--c:var(--green)"><div class="icon">🏆</div><h3>Gewinn allein</h3><p>… aber auch den <b>Verlust allein</b></p></div>
+  </div>
+  <p class="hand reveal" style="margin-top:44px">→ Frei &amp; unabhängig – aber das volle Risiko und nur das eigene Geld.</p>
+  <div class="pagenr">05</div>
+</section>
+
+<!-- ========== 6 KG WAS IST ========== -->
+<section class="slide kg">
+  <div class="blob" style="width:700px;height:700px;left:-250px;bottom:-300px;opacity:.25"></div>
+  <div class="speaker">🎤 Person 2</div>
+  <span class="kicker reveal">02 · Kommanditgesellschaft</span>
+  <h2 class="reveal">Zwei Rollen, ein Team <span class="para" style="font-size:30px">§ 161 HGB</span></h2>
+  <div class="vs">
+    <div class="card reveal" style="--c:var(--red)"><div class="icon">👑</div><h3>Komplementär</h3><p><b>Vollhafter</b> – haftet unbeschränkt, auch privat.<br>Führt die Geschäfte.</p></div>
+    <div class="card reveal" style="--c:var(--kg)"><div class="icon">💼</div><h3>Kommanditist</h3><p><b>Teilhafter</b> – haftet nur bis zur Einlage.<br>Gibt vor allem Kapital.</p></div>
+  </div>
+  <p class="hand reveal" style="margin-top:40px">Mindestens 2 Personen: 1 Komplementär + 1 Kommanditist</p>
+  <div class="pagenr">06</div>
+</section>
+
+<!-- ========== 7 KG GRÜNDUNG ========== -->
+<section class="slide kg">
+  <div class="speaker">🎤 Person 3</div>
+  <span class="kicker reveal">02 · Gründung</span>
+  <h2 class="reveal">So entsteht eine KG</h2>
+  <div class="cards" style="grid-template-columns:repeat(3,1fr)">
+    <div class="card reveal"><div class="icon">📝</div><h3>Gesellschafts&shy;vertrag</h3><p>schriftlich, Notar ist ratsam</p></div>
+    <div class="card reveal"><div class="icon">🏛️</div><h3>Handels&shy;register</h3><p>Eintragung nötig</p></div>
+    <div class="card reveal"><div class="icon">💶</div><h3>Kosten</h3><p>einige Hundert bis wenige Tausend €</p></div>
+  </div>
+  <p class="reveal" style="margin-top:50px;font-size:44px;font-family:var(--font-display);font-weight:800">Mindestkapital? <mark>Keins!</mark></p>
+  <div class="pagenr">07</div>
+</section>
+
+<!-- ========== 8 KG WER HAT DAS SAGEN ========== -->
+<section class="slide kg">
+  <div class="speaker">🎤 Person 4</div>
+  <div class="split">
+    <div>
+      <span class="kicker reveal">02 · Führung &amp; Vertretung</span>
+      <h2 class="reveal">Wer hat das Sagen?</h2>
+      <ul class="clean">
+        <li class="reveal"><b>Geschäftsführung</b> nur Komplementär <span class="para">§ 164</span></li>
+        <li class="reveal"><b>Vertretung</b> nur Komplementär <span class="para">§ 170</span></li>
+        <li class="reveal">Kommanditist: Widerspruch nur bei <b>außergewöhnlichen</b> Geschäften</li>
+        <li class="reveal">Kommanditist darf Jahresabschluss <b>prüfen</b> <span class="para">§ 166</span></li>
+      </ul>
+    </div>
+    <div class="verdict pop" style="background:var(--kg)"><h3>Leo bleibt der Chef 👑</h3><p style="margin-top:20px">… und bekommt trotzdem Geld von Kommanditisten.</p></div>
+  </div>
+  <div class="pagenr">08</div>
+</section>
+
+<!-- ========== 9 KG HAFTUNG ========== -->
+<section class="slide kg">
+  <div class="speaker">🎤 Person 1</div>
+  <span class="kicker reveal">02 · Haftung</span>
+  <h2 class="reveal">„Einer für alle, alle für einen“</h2>
+  <div class="vs">
+    <div class="card reveal" style="--c:var(--red)"><div class="icon">👑</div><h3>Komplementär</h3><p>unbeschränkt · unmittelbar · <b>solidarisch</b><span class="para">§ 128</span></p></div>
+    <div class="card reveal" style="--c:var(--green)"><div class="icon">💼</div><h3>Kommanditist</h3><p>nur bis zur Höhe der <b>Einlage</b><span class="para">§ 171</span></p></div>
+  </div>
+  <p class="hand reveal" style="margin-top:44px">→ Für Leo als Komplementär ändert sich bei der Haftung nichts.</p>
+  <div class="pagenr">09</div>
+</section>
+
+<!-- ========== 10 KG RECHENBEISPIEL ========== -->
+<section class="slide kg">
+  <div class="speaker">🎤 Person 2</div>
+  <span class="kicker reveal">02 · Gewinnverteilung</span>
+  <h2 class="reveal" style="font-size:88px">Rechenbeispiel: 30.000 € Gewinn <span class="para" style="font-size:28px">§§ 121, 168</span></h2>
+  <div class="calc">
+    <div class="card reveal"><p>Leo (Komplementär)</p><div class="num">100.000 €</div><p>Einlage → <b>4 % = 4.000 €</b></p></div>
+    <div class="card reveal"><p>Kommanditistin</p><div class="num">50.000 €</div><p>Einlage → <b>4 % = 2.000 €</b></p></div>
+    <div class="card reveal" style="--c:var(--gold)"><p>Rest</p><div class="num" style="color:#c98a00">24.000 €</div><p><b>„angemessen“</b> verteilt</p></div>
+  </div>
+  <div class="bar reveal"><div style="flex:22;background:var(--kg)">Leo 22.000 €</div><div style="flex:8;background:var(--eu)">Kommanditistin 8.000 €</div></div>
+  <div class="pagenr">10</div>
+</section>
+
+<!-- ========== 11 GMBH WAS IST ========== -->
+<section class="slide gmbh">
+  <div class="blob" style="width:900px;height:900px;right:-300px;top:-300px"></div>
+  <div class="speaker">🎤 Person 3</div>
+  <div class="split">
+    <div>
+      <span class="kicker reveal">03 · GmbH</span>
+      <h2 class="reveal">Die Firma als eigene Person</h2>
+      <ul class="clean">
+        <li class="reveal"><b>Kapitalgesellschaft</b></li>
+        <li class="reveal"><b>Juristische Person</b>: hat eigene Rechte &amp; Pflichten <span class="para">§ 13</span></li>
+        <li class="reveal"><b>1 Person</b> reicht zur Gründung <span class="para">§ 1</span></li>
+      </ul>
+    </div>
+    <div style="text-align:center"><div class="big-emoji float pop">🏢</div><p class="hand" style="color:var(--ink)">Leo kann allein gründen!</p></div>
+  </div>
+  <div class="pagenr">11</div>
+</section>
+
+<!-- ========== 12 GMBH GRÜNDUNG ========== -->
+<section class="slide gmbh">
+  <div class="speaker">🎤 Person 4</div>
+  <span class="kicker reveal">03 · Gründung &amp; Kapital</span>
+  <h2 class="reveal">Mehr Aufwand am Start</h2>
+  <div class="cards" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card reveal"><div class="icon">✍️</div><h3>Notar</h3><p>Vertrag <b>muss</b> beurkundet werden</p></div>
+    <div class="card reveal"><div class="icon">🏛️</div><h3>Register</h3><p>GmbH existiert erst <b>nach</b> Eintragung <span class="para">§ 11</span></p></div>
+    <div class="card reveal" style="--c:var(--gold)"><div class="icon">💶</div><h3>25.000 €</h3><p>Stammkapital, mind. 12.500 € sofort <span class="para">§ 5</span></p></div>
+    <div class="card reveal"><div class="icon">🧾</div><h3>1–3 Tsd. €</h3><p>Gründungs&shy;kosten</p></div>
+  </div>
+  <div class="pagenr">12</div>
+</section>
+
+<!-- ========== 13 GMBH FÜHRUNG ========== -->
+<section class="slide gmbh">
+  <div class="speaker">🎤 Person 1</div>
+  <span class="kicker reveal">03 · Führung &amp; Vertretung</span>
+  <h2 class="reveal">Der Geschäftsführer lenkt</h2>
+  <div class="vs">
+    <div class="card reveal"><div class="icon">🧑‍💼</div><h3>Geschäftsführung <span class="para">§ 6</span></h3><p>ein oder mehrere Geschäftsführer – müssen <b>keine</b> Gesellschafter sein. Leo kann sich selbst bestellen.</p></div>
+    <div class="card reveal"><div class="icon">🤝</div><h3>Vertretung <span class="para">§ 35</span></h3><p>durch die Geschäftsführer. Mehrere → <b>gemeinsam</b>, wenn der Vertrag nichts anderes sagt.</p></div>
+  </div>
+  <div class="pagenr">13</div>
+</section>
+
+<!-- ========== 14 GMBH HAFTUNG ========== -->
+<section class="slide gmbh" style="background:var(--gmbh);color:#fff">
+  <div class="speaker" style="color:var(--ink)">🎤 Person 2</div>
+  <div class="split">
+    <div>
+      <span class="kicker reveal" style="background:#fff;color:var(--gmbh)">03 · Haftung</span>
+      <h2 class="reveal" style="font-size:120px">Privat&shy;vermögen geschützt!</h2>
+      <p class="reveal">Für Schulden haftet <b>nur das Gesellschaftsvermögen</b> <span class="para">§ 13 Abs. 2</span></p>
+      <p class="hand reveal" style="color:var(--gold);margin-top:30px">Das genaue Gegenteil zur Einzelunternehmung</p>
+    </div>
+    <div style="text-align:center"><div class="big-emoji pop" style="font-size:320px">🛡️</div></div>
+  </div>
+  <div class="pagenr" style="color:#fff">14</div>
+</section>
+
+<!-- ========== 15 GMBH GEWINN ========== -->
+<section class="slide gmbh">
+  <div class="speaker">🎤 Person 3</div>
+  <span class="kicker reveal">03 · Gewinn &amp; Verlust</span>
+  <h2 class="reveal">Geteilt nach Anteilen</h2>
+  <div class="cards" style="grid-template-columns:repeat(3,1fr)">
+    <div class="card reveal" style="--c:var(--green)"><div class="icon">📈</div><h3>Gewinn</h3><p>nach Geschäftsanteilen <span class="para">§ 29</span> – Versammlung entscheidet: ausschütten oder behalten</p></div>
+    <div class="card reveal" style="--c:var(--green)"><div class="icon">📉</div><h3>Verlust</h3><p>nur bis zur Höhe der <b>Einlage</b></p></div>
+    <div class="card reveal" style="--c:var(--red)"><div class="icon">🗂️</div><h3>Aber …</h3><p><b>mehr Bürokratie</b>: Buchführung, Jahresabschluss</p></div>
+  </div>
+  <div class="pagenr">15</div>
+</section>
+
+<!-- ========== 16 VERGLEICH ========== -->
+<section class="slide" style="padding-top:80px">
+  <div class="speaker">🎤 Person 4</div>
+  <span class="kicker reveal">04 · Vergleich</span>
+  <table class="cmp reveal">
+    <tr><th style="background:none"></th><th style="background:var(--eu)">e.K.</th><th style="background:var(--kg)">KG</th><th style="background:var(--gmbh)">GmbH</th></tr>
+    <tr><td>Gründung</td><td class="g">einfach</td><td class="y">mittel</td><td class="r">aufwendig</td></tr>
+    <tr><td>Mindestkapital</td><td class="g">keins</td><td class="g">keins</td><td class="r">25.000 €</td></tr>
+    <tr><td>Gründer mind.</td><td class="g">1</td><td class="r">2</td><td class="g">1</td></tr>
+    <tr><td>Kapitalbeschaffung</td><td class="r">nur eigenes Geld</td><td class="g">Kommanditisten</td><td class="g">neue Anteile</td></tr>
+    <tr><td>Leo entscheidet</td><td class="g">allein</td><td class="g">als Komplementär</td><td class="g">als Geschäftsführer</td></tr>
+    <tr><td>Haftung für Leo</td><td class="r">voll + privat</td><td class="r">voll + privat</td><td class="g">nur Firma</td></tr>
+  </table>
+  <div class="pagenr">16</div>
+</section>
+
+<!-- ========== 17 EMPFEHLUNG ========== -->
+<section class="slide">
+  <div class="speaker">🎤 Person 1 + 2</div>
+  <span class="kicker reveal">04 · Empfehlung</span>
+  <h2 class="reveal">Was ist Leo wichtiger?</h2>
+  <div class="vs" style="align-items:stretch">
+    <div class="card reveal" style="--c:var(--kg)"><div class="icon">💰👑</div><h3>Kapital + Chef bleiben</h3><p>→ <b style="color:var(--kg)">KG</b></p></div>
+    <div class="verdict reveal"><div class="icon" style="font-size:72px">🛡️</div><h3>Sicherheit → GmbH</h3><p style="margin-top:14px">Unsere Empfehlung: Das Haftungsrisiko ist Leos größtes Problem.</p></div>
+  </div>
+  <div class="pagenr">17</div>
+</section>
+
+<!-- ========== 18 QUIZ ========== -->
+<section class="slide quiz">
+  <div class="speaker">🎤 Person 3 + 4</div>
+  <span class="kicker reveal">Quiz</span>
+  <h2 class="reveal">Wer haftet bei der KG mit dem Privat&shy;vermögen?</h2>
+  <div class="answer" id="answer">👑 Der Komplementär!</div>
+  <p class="hand reveal" style="margin-top:60px;color:var(--ink)">Danke fürs Zuhören! Fragen?</p>
+</section>
+
+</main>
+</div>
+<div class="progress" id="progress"></div>
+
+<script>
+/* ===========================================
+   SLIDE PRESENTATION CONTROLLER
+   Pfeiltasten / Leertaste / Wischen / Mausrad
+   Auf der Quiz-Folie: erster Klick/Taste zeigt die Antwort
+   =========================================== */
+class SlidePresentation{
+  constructor(){
+    this.slides=[...document.querySelectorAll('.slide')];
+    this.i=0; this.stage=document.getElementById('deckStage');
+    this.scale(); addEventListener('resize',()=>this.scale());
+    addEventListener('keydown',e=>{
+      if(['ArrowRight','ArrowDown',' ','PageDown','Enter'].includes(e.key)){e.preventDefault();this.next()}
+      if(['ArrowLeft','ArrowUp','PageUp'].includes(e.key)){e.preventDefault();this.go(this.i-1)}
+    });
+    let x0=null;
+    addEventListener('touchstart',e=>x0=e.touches[0].clientX);
+    addEventListener('touchend',e=>{if(x0===null)return;const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>50)d<0?this.next():this.go(this.i-1);x0=null});
+    let lock=false;
+    addEventListener('wheel',e=>{if(lock)return;lock=true;setTimeout(()=>lock=false,700);e.deltaY>0?this.next():this.go(this.i-1)});
+    addEventListener('click',()=>this.next());
+    this.go(0);
+  }
+  scale(){const f=Math.min(innerWidth/1920,innerHeight/1080);this.stage.style.transform=`translate(${(innerWidth-1920*f)/2}px,${(innerHeight-1080*f)/2}px) scale(${f})`}
+  next(){
+    const a=document.getElementById('answer');
+    if(this.i===this.slides.length-1&&!a.classList.contains('show')){a.classList.add('show');return}
+    this.go(this.i+1);
+  }
+  go(n){
+    this.i=Math.max(0,Math.min(n,this.slides.length-1));
+    this.slides.forEach((s,k)=>{s.classList.toggle('active',k===this.i);s.classList.toggle('visible',k===this.i)});
+    document.getElementById('progress').style.width=((this.i+1)/this.slides.length*100)+'%';
+  }
+}
+new SlidePresentation();
+</script>
+</body>
+</html>
