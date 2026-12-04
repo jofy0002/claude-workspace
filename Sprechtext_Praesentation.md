@@ -89,12 +89,15 @@ Hier seht ihr alle drei Rechtsformen nebeneinander. Grün bedeutet Vorteil für 
 - **Entscheidungen:** Bei allen drei kann Leo die Kontrolle behalten.
 - **Haftung:** Bei der Einzelunternehmung und bei der KG (als Komplementär) haftet Leo voll. **Nur bei der GmbH ist sein Privatvermögen geschützt.**
 
-### 🎤 Jona + Toke – *[Folie 17 – Unsere Empfehlung]*
+### 🎤 Jona – *[Folie 17 – Argumentationswippe]*
+Jetzt legen wir die Argumente auf die Wippe. *(klicken)* Für die KG spricht: kein Mindestkapital, Leo bleibt als Komplementär der Chef, und er bekommt Kapital durch Kommanditisten. *(klicken)* Für die GmbH spricht: Leos Privatvermögen ist geschützt, er kann allein gründen, und er bekommt Kapital durch neue Anteile. Das schwerste Argument ist der Schutz des Privatvermögens. *(klicken)* Deshalb kippt die Wippe Richtung GmbH.
+
+### 🎤 Jona + Toke – *[Folie 18 – Unsere Empfehlung]*
 **Jona:** Unsere Empfehlung hängt davon ab, was Leo am wichtigsten ist. Will er **schnell an Kapital** kommen und **Chef bleiben**, dann passt die **KG**.
 
 **Toke:** Will er **sein Privatvermögen schützen** und kann er die 25.000 € aufbringen, dann passt die **GmbH**. Wir empfehlen die **GmbH**, weil das Haftungsrisiko der größte Nachteil von Leos bisheriger Situation ist.
 
-### 🎤 Bijan + Noah – *[Folie 18 – Quiz / Fragen]*
+### 🎤 Bijan + Noah – *[Folie 19 – Quiz / Fragen]*
 **Bijan:** Zum Schluss noch eine kurze Frage an euch: Wer haftet bei der KG mit dem Privatvermögen? *(Antwort: der Komplementär)*
 
 **Noah:** Danke fürs Zuhören! Habt ihr noch Fragen?
