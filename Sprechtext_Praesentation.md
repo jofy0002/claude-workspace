@@ -90,7 +90,11 @@ Hier seht ihr alle drei Rechtsformen nebeneinander. Grün bedeutet Vorteil für 
 - **Haftung:** Bei der Einzelunternehmung und bei der KG (als Komplementär) haftet Leo voll. **Nur bei der GmbH ist sein Privatvermögen geschützt.**
 
 ### 🎤 Jona – *[Folie 17 – Argumentationswippe]*
-Wir haben GmbH und KG mit einer Argumentationswippe gegeneinander abgewogen. Links steht die GmbH, rechts die KG. Jedes Argument bekommt ein Gewicht von 1 bis 3. *(klicken)* Für die GmbH spricht vor allem, dass Leos Privatvermögen geschützt ist, das wiegt 3. *(klicken)* Dazu kommt, dass er allein gründen kann *(klicken)* und durch neue Anteile Kapital bekommt, je 1. *(klicken)* Für die KG spricht, dass kein Mindestkapital nötig ist, das wiegt 2, *(klicken)* außerdem die günstigere Gründung *(klicken)* und Kapital durch Kommanditisten, je 1. GmbH: 5 Punkte, KG: 4 Punkte. Die Wippe kippt also knapp Richtung GmbH.
+Wir haben GmbH und KG mit einer Argumentationswippe gegeneinander abgewogen. Links steht die GmbH, rechts die KG. Jedes Argument bekommt ein Gewicht von 1 bis 3. Bei jedem *(klicken)* kommt ein Argument dazu.
+- **Für die GmbH:** *(klicken)* Leos Privatvermögen ist geschützt, das wiegt 3. *(klicken)* Verluste trägt er nur bis zu seiner Einlage, *(klicken)* und eine GmbH wirkt seriöser bei Banken und Kunden, je 2. *(klicken)* Außerdem kann er allein gründen, *(klicken)* bekommt Kapital durch neue Anteile, *(klicken)* kann den Geschäftsführer frei wählen, *(klicken)* und die Firma besteht unabhängig von den Personen weiter, je 1. Das sind **11 Punkte**.
+- **Für die KG:** *(klicken)* Es ist kein Mindestkapital nötig, *(klicken)* Leo bleibt als Komplementär der Chef, *(klicken)* und es gibt weniger Bürokratie, je 2. *(klicken)* Die Gründung ist günstiger, *(klicken)* Kapital kommt durch Kommanditisten, *(klicken)* ein Notar ist nicht zwingend nötig, *(klicken)* und die Kommanditisten reden kaum mit, je 1. Das sind **10 Punkte**.
+
+GmbH 11 zu KG 10: Die Wippe kippt knapp Richtung GmbH.
 
 ### 🎤 Jona + Toke – *[Folie 18 – Unsere Empfehlung]*
 **Jona:** Unsere Empfehlung hängt davon ab, was Leo am wichtigsten ist. Will er **schnell an Kapital** kommen und **Chef bleiben**, dann passt die **KG**.
