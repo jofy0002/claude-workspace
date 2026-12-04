@@ -393,9 +393,34 @@ table.cmp th{padding-top:26px!important}
   <div class="body">
     <h2>Wer haftet bei der KG mit dem Privatvermögen?</h2>
     <p class="answer" id="answer">Der Komplementär.</p>
-    <p class="lead" style="margin-top:80px;color:var(--ink)">Danke fürs Zuhören. Habt ihr Fragen?</p>
+    
   </div>
   <p class="who">Bijan und Noah</p>
+</section>
+
+<!-- 19 QUELLEN -->
+<section class="slide">
+  <div class="body">
+    <h2>Quellen</h2>
+    <ul class="rows" style="--c:var(--ink)">
+      <li style="font-size:28px">Handelsgesetzbuch (HGB), §§ 19, 120, 121, 128, 161–171, gesetze-im-internet.de</li>
+      <li style="font-size:28px">GmbH-Gesetz (GmbHG), §§ 1, 5, 6, 11, 13, 29, 35, 37, gesetze-im-internet.de</li>
+      <li style="font-size:28px">Hartmann/Härter (2010): Allgemeine Wirtschaftslehre für kaufmännische Auszubildende</li>
+      <li style="font-size:28px">Unterrichtsmaterial: Infotexte zu Einzelunternehmung, KG und GmbH</li>
+      <li style="font-size:28px">Erklärvideos: youtu.be/txy7gSzYymE, youtu.be/gUJK-Na1hVE, youtu.be/JHDp2AeCSRs</li>
+      <li style="font-size:28px">Fotos: Wikimedia Commons (R. Breitinger, Blogtrepreneur, PawełMM, J. Monnin)</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 20 DANKE -->
+<section class="slide title">
+  <div class="body">
+    <h1>Danke fürs Zuhören!</h1>
+    <p class="lead" style="color:#A9B4BA;margin-top:40px">Habt ihr noch Fragen?</p>
+  </div>
+  <div class="stripes"><div style="background:var(--eu)">e.K.</div><div style="background:var(--kg)">KG</div><div style="background:var(--gmbh)">GmbH</div></div>
+  <p class="names">Jona, Toke, Bijan und Noah</p>
 </section>
 
 </main>
@@ -428,7 +453,7 @@ class SlidePresentation{
   scale(){const f=Math.min(innerWidth/1920,innerHeight/1080);this.stage.style.transform=`translate(${(innerWidth-1920*f)/2}px,${(innerHeight-1080*f)/2}px) scale(${f})`}
   next(){
     const a=document.getElementById('answer');
-    if(this.i===this.slides.length-1&&!a.classList.contains('show')){a.classList.add('show');return}
+    if(this.slides[this.i].contains(a)&&!a.classList.contains('show')){a.classList.add('show');return}
     this.go(this.i+1);
   }
   go(n){
