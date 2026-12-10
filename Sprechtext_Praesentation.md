@@ -6,12 +6,12 @@ Die Zeit hinter jeder Folie (⏱) ist ein Richtwert. Wer schneller spricht, ist 
 
 ## Wer spricht wann?
 
-| Person | Folien | Redezeit |
-|---|---|---|
-| Jona | 1, 3, 11, 14, 19 | ca. 2:25 Min. |
-| Toke | 2, 6, 10, 15, 18 | ca. 3:20 Min. |
-| Bijan | 4, 7, 9, 12, 17 (zus. mit Noah) | ca. 3:50 Min. |
-| Noah | 5, 8, 13, 16, 17 (zus. mit Bijan) | ca. 3:50 Min. |
+| Person | Folien |
+|---|---|
+| Jona | 1, 3, 11, 14, 19 |
+| Toke | 2, 6, 10, 15, 18 |
+| Bijan | 4, 7, 9, 12, 17 (zus. mit Noah) |
+| Noah | 5, 8, 13, 16, 17 (zus. mit Bijan) |
 
 *(klicken)* heißt: einmal weiterklicken, dann erscheint der nächste Kasten auf der Folie.
 
