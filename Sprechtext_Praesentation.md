@@ -10,8 +10,8 @@ Die Zeit hinter jeder Folie (⏱) ist ein Richtwert. Wer schneller spricht, ist 
 |---|---|
 | Jona | 1, 3, 11, 14, 19 |
 | Toke | 2, 6, 10, 15, 18 |
-| Bijan | 4, 7, 9, 12, 17 (zus. mit Noah) |
-| Noah | 5, 8, 13, 16, 17 (zus. mit Bijan) |
+| Bijan | 4, 7, 9, 12, 16 |
+| Noah | 5, 8, 13, 17 |
 
 *(klicken)* heißt: einmal weiterklicken, dann erscheint der nächste Kasten auf der Folie.
 
@@ -39,19 +39,21 @@ Jetzt kommt der Haken: Der Inhaber **haftet unbeschränkt**, also *(klicken)* mi
 *(klicken)* Dafür gehört ihm der **Gewinn allein**. Den **Verlust trägt er aber auch allein**.
 Für Leo heißt das: Er ist frei und unabhängig, aber er trägt das volle Risiko und hat nur sein eigenes Geld. Wenn er wachsen will, braucht er vielleicht eine andere Rechtsform.
 
-### Toke – *[Folie 6 – Zwei Rollen, mindestens zwei Personen]* · ⏱ 45 Sek.
+### Toke – *[Folie 6 – Zwei Rollen, mindestens zwei Personen]* · ⏱ 55 Sek.
 Die Kommanditgesellschaft ist eine **Personengesellschaft**. Das Besondere ist, dass es zwei Arten von Gesellschaftern gibt (§ 161 HGB):
 - *(klicken)* den **Komplementär**: Er haftet voll und unbeschränkt, auch mit seinem Privatvermögen.
 - *(klicken)* den **Kommanditisten**: Er haftet nur bis zur Höhe seiner Einlage.
 
-Man braucht also **mindestens zwei Personen**: einen Komplementär und einen Kommanditisten. *(klicken)* Für Leo heißt das: Er wird Komplementär, und Partner geben als Kommanditisten Geld.
+Man braucht also **mindestens zwei Personen**: einen Komplementär und einen Kommanditisten. *(klicken)* Für Leo heißt das: Er wird Komplementär, und Partner geben als Kommanditisten Geld. Kapital bekommt die KG vor allem über die **Einlagen der Kommanditisten**, außerdem über **Bankkredite** oder weitere Investoren, die als Kommanditisten eintreten.
 
 ### Bijan – *[Folie 7 – Gründung ohne Mindestkapital]* · ⏱ 35 Sek.
 Die Gründung ist relativ einfach. Man braucht einen **Gesellschaftsvertrag**, der ohne Notar geschlossen werden kann (schriftlich ist sinnvoll), und eine **Eintragung ins Handelsregister**. Für die Anmeldung zum Handelsregister braucht man einen Notar, der die Unterschriften beglaubigt (§ 12 HGB). Die Kosten liegen bei einigen hundert bis ein paar tausend Euro. Wichtig ist: Es gibt **kein Mindestkapital**.
 
-### Noah – *[Folie 8 – Als Komplementär bleibt Leo der Chef]* · ⏱ 30 Sek.
+### Noah – *[Folie 8 – Als Komplementär bleibt Leo der Chef]* · ⏱ 40 Sek.
 Die **Geschäftsführung und die Vertretung** liegen nur beim Komplementär (§§ 164 und 170 HGB). Die Kommanditisten dürfen nur bei **außergewöhnlichen Geschäften** widersprechen. Außerdem dürfen sie den **Jahresabschluss prüfen** (§ 166).
 Für Leo heißt das: Wenn er Komplementär ist, **bleibt er der Chef** und bekommt trotzdem Geld von Kommanditisten.
+
+Außerdem muss die KG **ordentlich Buch führen** und jedes Jahr einen **Jahresabschluss** aus Bilanz und Gewinn- und Verlustrechnung erstellen. Kleinere KGs haben dabei Erleichterungen.
 
 ### Bijan – *[Folie 9 – Als Komplementär haftet Leo weiter mit allem]* · ⏱ 35 Sek.
 Der Komplementär haftet **unbeschränkt, unmittelbar und solidarisch**, also „einer für alle, alle für einen“: *(klicken)* mit dem Geschäftsvermögen *(klicken)* und mit dem Privatvermögen. Der Kommanditist haftet **nur bis zu seiner Einlage** (§ 171).
@@ -70,12 +72,13 @@ Einen Verlust trägt der Kommanditist **nur bis zu seiner Einlage** (§ 167).
 Die GmbH ist eine **Kapitalgesellschaft** und eine **juristische Person** (§ 13 GmbHG). Das heißt, die GmbH selbst hat Rechte und Pflichten. Sie kann zum Beispiel Eigentum haben, klagen und verklagt werden.
 Zur Gründung reicht schon **eine einzige Person** (§ 1). Leo könnte also allein eine GmbH gründen.
 
-### Bijan – *[Folie 12 – Gründung mit 25.000 € Stammkapital]* · ⏱ 45 Sek.
+### Bijan – *[Folie 12 – Gründung mit 25.000 € Stammkapital]* · ⏱ 55 Sek.
 Die Gründung ist aufwendiger als bei den anderen Rechtsformen:
 - Der Gesellschaftsvertrag **muss notariell beurkundet** werden, und die GmbH muss ins Handelsregister eingetragen werden.
 - Die GmbH **existiert erst nach der Eintragung**. Wer vorher in ihrem Namen handelt, haftet persönlich (§ 11).
 - Das **Stammkapital beträgt mindestens 25.000 €** (§ 5). Davon müssen mindestens 12.500 € bei der Gründung eingezahlt werden.
 - Die Gründungskosten liegen laut unserem Material bei etwa **1.000 bis 3.000 €**, vor allem für Notar und Handelsregister.
+- **Mehr Kapital** kann die GmbH später über neue Gesellschafter, neue Geschäftsanteile, Darlehen oder einbehaltene Gewinne bekommen.
 
 ### Noah – *[Folie 13 – Leo kann sich selbst zum Geschäftsführer machen]* · ⏱ 30 Sek.
 Die GmbH braucht einen oder mehrere **Geschäftsführer** (§ 6). Diese müssen keine Gesellschafter sein, aber Leo kann sich natürlich selbst zum Geschäftsführer machen. Die Geschäftsführer **vertreten die GmbH nach außen** (§ 35). Gibt es mehrere, vertreten sie die GmbH gemeinsam, wenn der Vertrag nichts anderes sagt.
@@ -86,7 +89,7 @@ Das ist der wichtigste Punkt: *(klicken)* Für die Schulden haftet **nur das Ges
 ### Toke – *[Folie 15 – Gewinn nach Anteilen, Verlust höchstens die Einlage]* · ⏱ 30 Sek.
 Der Gewinn wird nach dem **Verhältnis der Geschäftsanteile** verteilt (§ 29). Die Gesellschafterversammlung entscheidet, ob der Gewinn ausgeschüttet oder im Unternehmen behalten wird. Verluste trägt jeder Gesellschafter nur bis zur Höhe seiner Einlage. Ein Nachteil ist, dass es **mehr Bürokratie** gibt, zum Beispiel bei der Buchführung und beim Jahresabschluss.
 
-### Noah – *[Folie 16 – Vergleich]* · ⏱ 55 Sek.
+### Bijan – *[Folie 16 – Vergleich]* · ⏱ 55 Sek.
 Hier seht ihr alle drei Rechtsformen nebeneinander. Ein Haken bedeutet Vorteil für Leo, ein Kreuz Nachteil. Die wichtigste Zeile ist unten gelb markiert: die Haftung.
 - **Gründung:** Die Einzelunternehmung ist am einfachsten, die GmbH am aufwendigsten.
 - **Kapital:** Einzelunternehmung und KG brauchen kein Mindestkapital, die GmbH braucht 25.000 €.
@@ -94,15 +97,15 @@ Hier seht ihr alle drei Rechtsformen nebeneinander. Ein Haken bedeutet Vorteil f
 - **Entscheidungen:** Bei allen drei kann Leo die Kontrolle behalten.
 - **Haftung:** Bei der Einzelunternehmung und bei der KG (als Komplementär) haftet Leo voll. **Nur bei der GmbH ist sein Privatvermögen geschützt.**
 
-### Bijan + Noah – *[Folie 17 – Argumentationswippe: GmbH oder KG?]* · ⏱ 2:15
-**Bijan:** Wir haben GmbH und KG mit einer Argumentationswippe gegeneinander abgewogen. Links steht die GmbH, rechts die KG. Blaue Kästen sprechen für die GmbH, grüne für die KG. Jedes Argument bekommt ein Gewicht von 1 bis 3, je weiter außen und je größer der Kasten, desto schwerer. Bei jedem *(klicken)* fällt ein Kasten auf die Wippe.
+### Noah – *[Folie 17 – Argumentationswippe: GmbH oder KG?]* · ⏱ 2:10
+Wir haben GmbH und KG mit einer Argumentationswippe gegeneinander abgewogen. Links steht die GmbH, rechts die KG. Blaue Kästen sprechen für die GmbH, grüne für die KG. Jedes Argument bekommt ein Gewicht von 1 bis 3, je weiter außen und je größer der Kasten, desto schwerer. Bei jedem *(klicken)* fällt ein Kasten auf die Wippe.
 
 > **Tipp:** Die schweren Argumente (Gewicht 3 und 2) kurz begründen. Die leichten (Gewicht 1) nur in einem kurzen Satz nennen und zügig weiterklicken. So bleibt jedes Argument erwähnt, aber die Folie dauert trotzdem nur gut 2 Minuten.
 
-- **Bijan – Für die GmbH:** *(klicken)* Leos Privatvermögen ist geschützt, das wiegt 3. *(klicken)* Verluste trägt er nur bis zu seiner Einlage, *(klicken)* und eine GmbH wirkt seriöser bei Banken und Kunden, je 2. *(klicken)* Außerdem kann er allein gründen, *(klicken)* bekommt Kapital durch neue Anteile, *(klicken)* kann den Geschäftsführer frei wählen, *(klicken)* und die Firma besteht unabhängig von den Personen weiter, je 1. Das sind **11 Punkte**.
-- **Noah – Für die KG:** *(klicken)* Es ist kein Mindestkapital nötig, *(klicken)* Leo bleibt als Komplementär der Chef, *(klicken)* und es gibt weniger Bürokratie, je 2. *(klicken)* Die Gründung ist günstiger, *(klicken)* Kapital kommt durch Kommanditisten, *(klicken)* der Vertrag geht ohne Notar, *(klicken)* und die Kommanditisten reden kaum mit, je 1. Das sind **10 Punkte**.
+- **Für die GmbH:** *(klicken)* Leos Privatvermögen ist geschützt, das wiegt 3. *(klicken)* Verluste trägt er nur bis zu seiner Einlage, *(klicken)* und eine GmbH wirkt seriöser bei Banken und Kunden, je 2. *(klicken)* Außerdem kann er allein gründen, *(klicken)* bekommt Kapital durch neue Anteile, *(klicken)* kann den Geschäftsführer frei wählen, *(klicken)* und die Firma besteht unabhängig von den Personen weiter, je 1. Das sind **11 Punkte**.
+- **Für die KG:** *(klicken)* Es ist kein Mindestkapital nötig, *(klicken)* Leo bleibt als Komplementär der Chef, *(klicken)* und es gibt weniger Bürokratie, je 2. *(klicken)* Die Gründung ist günstiger, *(klicken)* Kapital kommt durch Kommanditisten, *(klicken)* der Vertrag geht ohne Notar, *(klicken)* und die Kommanditisten reden kaum mit, je 1. Das sind **10 Punkte**.
 
-**Noah:** *(klicken)* Jetzt kippt die Wippe: GmbH 11 zu KG 10. Sie neigt sich knapp Richtung GmbH, vor allem wegen des Haftungsschutzes.
+*(klicken)* Jetzt kippt die Wippe: GmbH 11 zu KG 10. Sie neigt sich knapp Richtung GmbH, vor allem wegen des Haftungsschutzes.
 
 ### Toke – *[Folie 18 – Unsere Empfehlung]* · ⏱ 40 Sek.
 Unsere Empfehlung hängt davon ab, was Leo am wichtigsten ist. *(klicken)* Will er **schnell an Kapital** kommen und **Chef bleiben**, dann passt die **KG**.
