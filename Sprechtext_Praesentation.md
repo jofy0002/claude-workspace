@@ -45,7 +45,7 @@ Die Kommanditgesellschaft ist eine **Personengesellschaft**. Das Besondere ist, 
 Man braucht also **mindestens zwei Personen**: einen Komplementär und einen Kommanditisten. *(klicken)* Für Leo heißt das: Er wird Komplementär, und Partner geben als Kommanditisten Geld.
 
 ### Bijan – *[Folie 7 – Gründung ohne Mindestkapital]*
-Die Gründung ist relativ einfach. Man braucht einen **Gesellschaftsvertrag**, der am besten notariell beurkundet wird, und eine **Eintragung ins Handelsregister**. Die Kosten liegen bei einigen hundert bis ein paar tausend Euro. Wichtig ist: Es gibt **kein Mindestkapital**.
+Die Gründung ist relativ einfach. Man braucht einen **Gesellschaftsvertrag**, der ohne Notar geschlossen werden kann (schriftlich ist sinnvoll), und eine **Eintragung ins Handelsregister**. Für die Anmeldung zum Handelsregister braucht man einen Notar, der die Unterschriften beglaubigt (§ 12 HGB). Die Kosten liegen bei einigen hundert bis ein paar tausend Euro. Wichtig ist: Es gibt **kein Mindestkapital**.
 
 ### Noah – *[Folie 8 – Als Komplementär bleibt Leo der Chef]*
 Die **Geschäftsführung und die Vertretung** liegen nur beim Komplementär (§§ 164 und 170 HGB). Die Kommanditisten dürfen nur bei **außergewöhnlichen Geschäften** widersprechen. Außerdem dürfen sie den **Jahresabschluss prüfen** (§ 166).
@@ -73,7 +73,7 @@ Die Gründung ist aufwendiger als bei den anderen Rechtsformen:
 - Der Gesellschaftsvertrag **muss notariell beurkundet** werden, und die GmbH muss ins Handelsregister eingetragen werden.
 - Die GmbH **existiert erst nach der Eintragung**. Wer vorher in ihrem Namen handelt, haftet persönlich (§ 11).
 - Das **Stammkapital beträgt mindestens 25.000 €** (§ 5). Davon müssen mindestens 12.500 € bei der Gründung eingezahlt werden.
-- Die Gründungskosten liegen bei etwa **1.000 bis 3.000 €**.
+- Die Gründungskosten liegen laut unserem Material bei etwa **1.000 bis 3.000 €**, vor allem für Notar und Handelsregister.
 
 ### Jona – *[Folie 13 – Leo kann sich selbst zum Geschäftsführer machen]*
 Die GmbH braucht einen oder mehrere **Geschäftsführer** (§ 6). Diese müssen keine Gesellschafter sein, aber Leo kann sich natürlich selbst zum Geschäftsführer machen. Die Geschäftsführer **vertreten die GmbH nach außen** (§ 35). Gibt es mehrere, vertreten sie die GmbH gemeinsam, wenn der Vertrag nichts anderes sagt.
@@ -85,7 +85,7 @@ Das ist der wichtigste Punkt: *(klicken)* Für die Schulden haftet **nur das Ges
 Der Gewinn wird nach dem **Verhältnis der Geschäftsanteile** verteilt (§ 29). Die Gesellschafterversammlung entscheidet, ob der Gewinn ausgeschüttet oder im Unternehmen behalten wird. Verluste trägt jeder Gesellschafter nur bis zur Höhe seiner Einlage. Ein Nachteil ist, dass es **mehr Bürokratie** gibt, zum Beispiel bei der Buchführung und beim Jahresabschluss.
 
 ### Noah – *[Folie 16 – Vergleich]*
-Hier seht ihr alle drei Rechtsformen nebeneinander. Grün bedeutet Vorteil für Leo, rot Nachteil. Die wichtigste Zeile ist unten gelb markiert: die Haftung.
+Hier seht ihr alle drei Rechtsformen nebeneinander. Ein Haken bedeutet Vorteil für Leo, ein Kreuz Nachteil. Die wichtigste Zeile ist unten gelb markiert: die Haftung.
 - **Gründung:** Die Einzelunternehmung ist am einfachsten, die GmbH am aufwendigsten.
 - **Kapital:** Einzelunternehmung und KG brauchen kein Mindestkapital, die GmbH braucht 25.000 €.
 - **Gründer:** Für die Einzelunternehmung und die GmbH reicht eine Person, für die KG braucht man mindestens zwei.
@@ -93,14 +93,14 @@ Hier seht ihr alle drei Rechtsformen nebeneinander. Grün bedeutet Vorteil für 
 - **Haftung:** Bei der Einzelunternehmung und bei der KG (als Komplementär) haftet Leo voll. **Nur bei der GmbH ist sein Privatvermögen geschützt.**
 
 ### Jona – *[Folie 17 – Argumentationswippe: GmbH oder KG?]*
-Wir haben GmbH und KG mit einer Argumentationswippe gegeneinander abgewogen. Links steht die GmbH, rechts die KG. Blaue Kästen sprechen für die GmbH, grüne für die KG. Jedes Argument bekommt ein Gewicht von 1 bis 3, je weiter außen, desto schwerer. Bei jedem *(klicken)* kommt ein Kasten dazu.
+Wir haben GmbH und KG mit einer Argumentationswippe gegeneinander abgewogen. Links steht die GmbH, rechts die KG. Blaue Kästen sprechen für die GmbH, grüne für die KG. Jedes Argument bekommt ein Gewicht von 1 bis 3, je weiter außen und je größer der Kasten, desto schwerer. Bei jedem *(klicken)* fällt ein Kasten auf die Wippe.
 
 > **Tipp:** Die schweren Argumente (Gewicht 3 und 2) kurz begründen. Die leichten (Gewicht 1) nur in einem kurzen Satz nennen und zügig weiterklicken. So bleibt jedes Argument erwähnt, aber die Folie dauert nur etwa 1,5 Minuten.
 
 - **Für die GmbH:** *(klicken)* Leos Privatvermögen ist geschützt, das wiegt 3. *(klicken)* Verluste trägt er nur bis zu seiner Einlage, *(klicken)* und eine GmbH wirkt seriöser bei Banken und Kunden, je 2. *(klicken)* Außerdem kann er allein gründen, *(klicken)* bekommt Kapital durch neue Anteile, *(klicken)* kann den Geschäftsführer frei wählen, *(klicken)* und die Firma besteht unabhängig von den Personen weiter, je 1. Das sind **11 Punkte**.
-- **Für die KG:** *(klicken)* Es ist kein Mindestkapital nötig, *(klicken)* Leo bleibt als Komplementär der Chef, *(klicken)* und es gibt weniger Bürokratie, je 2. *(klicken)* Die Gründung ist günstiger, *(klicken)* Kapital kommt durch Kommanditisten, *(klicken)* ein Notar ist nicht zwingend nötig, *(klicken)* und die Kommanditisten reden kaum mit, je 1. Das sind **10 Punkte**.
+- **Für die KG:** *(klicken)* Es ist kein Mindestkapital nötig, *(klicken)* Leo bleibt als Komplementär der Chef, *(klicken)* und es gibt weniger Bürokratie, je 2. *(klicken)* Die Gründung ist günstiger, *(klicken)* Kapital kommt durch Kommanditisten, *(klicken)* der Vertrag geht ohne Notar, *(klicken)* und die Kommanditisten reden kaum mit, je 1. Das sind **10 Punkte**.
 
-*(klicken)* GmbH 11 zu KG 10: Die Wippe kippt knapp Richtung GmbH, vor allem wegen des Haftungsschutzes.
+*(klicken)* Jetzt kippt die Wippe: GmbH 11 zu KG 10. Sie neigt sich knapp Richtung GmbH, vor allem wegen des Haftungsschutzes.
 
 ### Jona + Toke – *[Folie 18 – Unsere Empfehlung]*
 **Jona:** Unsere Empfehlung hängt davon ab, was Leo am wichtigsten ist. *(klicken)* Will er **schnell an Kapital** kommen und **Chef bleiben**, dann passt die **KG**.
