@@ -1,6 +1,6 @@
 # Sprechtext – Präsentation: Welche Rechtsform passt zu Leo?
 
-**Gesamtdauer: ca. 14 Minuten** (ruhig gesprochen, mit Klicks und Wechseln). Ohne Fragen aus der Klasse. · **4 Personen, die sich abwechseln** · Folie 20 (Quellen) und Folie 21 (Danke) werden nur kurz gezeigt (zusammen ca. 30 Sek.).
+**Gesamtdauer: ca. 14–15 Minuten** (ruhig gesprochen, mit Klicks und Wechseln). Ohne Fragen aus der Klasse. · **4 Personen, die sich abwechseln** · Folie 20 (Quellen) und Folie 21 (Danke) werden nur kurz gezeigt (zusammen ca. 30 Sek.).
 
 Die Zeit hinter jeder Folie (⏱) ist ein Richtwert. Wer schneller spricht, ist früher fertig.
 
@@ -19,8 +19,10 @@ Tipp: Wer als Nächstes dran ist, stellt sich schon während der vorherigen Foli
 
 ---
 
-### Jona – *[Folie 1 – Titel]* · ⏱ 25 Sek.
-Hallo zusammen! Wir stellen euch heute drei Rechtsformen vor: die Einzelunternehmung, die Kommanditgesellschaft – kurz KG – und die GmbH. Am Ende geben wir eine Empfehlung, welche Rechtsform am besten zu Leo passt.
+### Jona – *[Folie 1 – Titel]* · ⏱ 40 Sek.
+Stellt euch vor: Ihr gründet eure eigene Firma. Ein Jahr läuft alles super. Dann geht euer größter Kunde pleite und zahlt seine Rechnung nicht. Ein paar Wochen später steht jemand vor eurer Haustür und will euer Auto. Nicht das Firmenauto, sondern euer privates. *(kurze Pause)* Ob das passieren kann, entscheidet eine einzige Wahl ganz am Anfang: die Rechtsform.
+
+Genau darum geht es heute. Wir stellen euch drei Rechtsformen vor: die Einzelunternehmung, die Kommanditgesellschaft – kurz KG – und die GmbH. Am Ende geben wir eine Empfehlung, welche Rechtsform am besten zu Leo passt.
 
 ### Toke – *[Folie 2 – Ablauf]* · ⏱ 20 Sek.
 Zuerst schauen wir uns die Einzelunternehmung an, dann die KG und die GmbH. Zum Schluss vergleichen wir alles und geben eine Empfehlung. Wir wechseln uns dabei immer ab.
